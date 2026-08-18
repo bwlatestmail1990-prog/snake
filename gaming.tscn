@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://gby41s0ty283"]
+
+[ext_resource type="Script" uid="uid://byyxbnqqj4jwg" path="res://snake_game.gd" id="1_vrkqe"]
+
+[node name="gaming" type="Node" unique_id=819419019]
+
+[node name="SnakeGame" type="Node2D" parent="." unique_id=467272641]
+script = ExtResource("1_vrkqe")
+
+[node name="Timer" type="Timer" parent="SnakeGame" unique_id=1187044915]
+
+[node name="ScoreLabel" type="Label" parent="SnakeGame" unique_id=798600672]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="HighScoreLabel" type="Label" parent="SnakeGame" unique_id=1564301452]
+offset_left = 700.0
+offset_right = 800.0
+offset_bottom = 250.0
